@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "author": "John Doe",
+        "text": "Great movie!",
+        "date": "01/01/2023",
+        "status": "Visible"
+    },
+    {
+        "id": 2,
+        "author": "Jane Smith",
+        "text": "Awesome!",
+        "date": "02/01/2023",
+        "status": "Visible"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "id": 321,
+        "title": "I Dream in Another Language",
+        "category": "Movie",
+        "rating": 9.2,
+        "views": 1000,
+        "status": "Visible",
+        "createdDate": "01/01/2023"
+    },
+    {
+        "id": 54,
+        "title": "Benched",
+        "category": "Movie",
+        "rating": 9.1,
+        "views": 800,
+        "status": "Visible",
+        "createdDate": "02/01/2023"
+    }
+]
